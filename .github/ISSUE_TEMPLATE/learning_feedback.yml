@@ -1,0 +1,26 @@
+name: Learning feedback
+description: Share a genuine experience using AlgoSpace
+title: "[Feedback]: "
+body:
+  - type: dropdown
+    id: context
+    attributes:
+      label: How did you use AlgoSpace?
+      options:
+        - Self-study
+        - Coursework
+        - Teaching
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: feedback
+    attributes:
+      label: What helped, and what could be clearer?
+      description: Name the lab and describe your actual experience. Do not include names or student identifiers.
+    validations:
+      required: true
+  - type: textarea
+    id: improvements
+    attributes:
+      label: What should improve next?

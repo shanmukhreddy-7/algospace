@@ -1,6 +1,22 @@
 # AlgoSpace
 
-Understand algorithms by watching them work.
+<p align="center"><img src="public/algospace-logo.svg" alt="AlgoSpace logo" width="96"></p>
+
+**Understand algorithms by watching them work.**
+
+[Try AlgoSpace](https://algospace-ten.vercel.app) · [Explore the modules](https://algospace-ten.vercel.app/learn) · [Report an issue](https://github.com/shanmukhreddy-7/algospace/issues/new/choose) · [Contribute](CONTRIBUTING.md)
+
+![CI](https://github.com/shanmukhreddy-7/algospace/actions/workflows/ci.yml/badge.svg) [![MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
+AlgoSpace is an educational tool for students, educators, and anyone learning algorithms. Explore 17 visual labs, step backward and forward through execution, inspect variables and pseudocode, and compare implementations with custom inputs. No account is required.
+
+## Contributing and feedback
+
+New contributors are welcome. See [the contribution guide](CONTRIBUTING.md), [roadmap](ROADMAP.md), and [security policy](SECURITY.md). If you use AlgoSpace for a course or self-study, share what helped, what was confusing, and which algorithm you would like next using the feedback issue template. Do not include personal student data.
+
+## License
+
+Original project code is licensed under the [MIT License](LICENSE). Third-party dependencies and bundled assets retain their respective licenses; see [third-party notices](THIRD_PARTY_NOTICES.md).
 
 An interactive university Design and Analysis of Algorithms laboratory. Built with React 19, TypeScript, Tailwind CSS, accessible Radix/Shadcn primitives, SVG visualizations, and Recharts. The project supports native Next.js deployment on Vercel and a Vinext/Vite Cloudflare Worker build for Sites hosting. The algorithm engine runs in the browser; no application backend or authentication is required.
 

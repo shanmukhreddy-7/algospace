@@ -10,6 +10,14 @@
 
 AlgoSpace is an educational tool for students, educators, and anyone learning algorithms. Explore 17 visual labs, step backward and forward through execution, inspect variables and pseudocode, and compare implementations with custom inputs. No account is required.
 
+## Screenshots
+
+Homepage and an interactive Merge Sort lab, captured from the deployed application.
+
+![AlgoSpace homepage and live quick-sort preview](docs/screenshots/home.jpg)
+
+![Merge Sort visualization and synchronized pseudocode](docs/screenshots/merge-sort.jpg)
+
 ## Contributing and feedback
 
 New contributors are welcome. See [the contribution guide](CONTRIBUTING.md), [roadmap](ROADMAP.md), and [security policy](SECURITY.md). If you use AlgoSpace for a course or self-study, share what helped, what was confusing, and which algorithm you would like next using the feedback issue template. Do not include personal student data.

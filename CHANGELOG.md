@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## v1.0.0 — release candidate
 
 - Add an MIT license for original project code, retaining third-party notices.
 - Add contributor and security documentation, issue and pull request templates, and a maintainer roadmap.
@@ -12,4 +12,4 @@
 - Algorithm comparison views, searchable curriculum, complexity learning, and a browser-side teaching engine.
 - Deterministic and property-based correctness checks, including graph, sorting, and backtracking cases.
 
-A versioned release should be published only after the release candidate passes verification.
+The v1.0.0 GitHub source release is published only after automated verification passes.
